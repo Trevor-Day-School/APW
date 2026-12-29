@@ -12,7 +12,7 @@ The core automation system is functional and includes several key components:
 - HTTP communication system on port 8888 for VM heartbeat monitoring and deadman's switch functionality
 - Automatic detection of context window exhaustion with VM rotation
 - Daily reset at 8PM that automatically resets all VM tokens
-- Auto-login configuration so VMs boot directly to desktop (password: NotArobot1244!)
+- Auto-login configuration so VMs boot directly to desktop
 - Memory management system that performs auto-cleanup when RAM drops below 500MB
 
 Several scripts have been developed for different purposes:
